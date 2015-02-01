@@ -61,3 +61,23 @@ reg_id: "0"
 }
 ]
 }
+
+### Create New Conversation
+POST new_conversation/
+
+name
+
+Response: Conversation ID
+
+### List Conversations
+GET list_conversations/
+
+### Add User To Conversation
+POST add_to_conversation/
+
+conv_id, user_id
+
+### Send and Broadcast Message To Conversation
+POST post_message/
+
+conv_id, author (string representing author's name), content
